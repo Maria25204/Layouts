@@ -1,0 +1,50 @@
+.container3{
+        display: flex;
+        display:grid;
+        grid-template-columns: 3fr 6fr 3fr;
+        grid-template-rows: auto;
+        grid-column: span2;
+        gap:10px;
+        height: 100vh;
+        
+        
+        
+}
+.item{
+    background-color: gray;
+    color: rgb(0, 0, 0);
+    font-size: 1rem;
+    padding: 20px;
+    font-family:Arial, Helvetica, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-self: stretch;
+    margin: 0px;
+    
+
+    
+}
+
+.A{
+    grid-column: 1/4;
+}
+.B1{
+    grid-row: 2/4;
+    height: 400px;
+}
+.B2{
+    grid-column: 2/3;
+    grid-row: 2/3;
+    height: 400px;
+    
+}
+
+.B3{
+    grid-column: 3/4;
+    grid-row: 2/4;
+    height: 400px;
+}
+.C{
+    grid-column: 1/4;
+}
